@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  skycast-staging:
+    image: skycast-api:${IMAGE_TAG:-latest}
+    container_name: skycast-staging
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+    environment:
+      - NODE_ENV=staging
+      - OPENWEATHER_API_KEY=${OPENWEATHER_API_KEY}
+      - PORT=3000
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+    labels:
+      - "environment=staging"
+      - "app=skycast"
+      - "build=${IMAGE_TAG:-latest}"

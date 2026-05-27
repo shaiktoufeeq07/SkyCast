@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+.env
+*.log
+trivy-report.txt
+dist/
+.DS_Store
+Thumbs.db
