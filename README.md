@@ -1,5 +1,6 @@
 # SkyCast API 
-Real-time weather dashboard with a full 7-stage Jenkins CI/CD pipeline
+
+> Real-time weather dashboard with a full 7-stage Jenkins CI/CD pipeline — built as a portfolio DevOps project.
 
 ![Pipeline](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?logo=jenkins&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
@@ -18,11 +19,17 @@ SkyCast is a Node.js/Express REST API that delivers real-time weather data from 
 | # | Stage | Tool | What it does |
 
 | 1 | **Build** | Docker | Multi-stage image build, tagged with build number |
+
 | 2 | **Test** | Jest + Supertest | 25+ unit & integration tests with coverage |
+
 | 3 | **Code Quality** | SonarQube | Duplication, complexity, coverage quality gate |
+
 | 4 | **Security** | Trivy | CVE scan — fails pipeline on CRITICAL vulns |
+
 | 5 | **Deploy** | Docker Compose | Auto-deploy to staging container on port 3001 |
+
 | 6 | **Release** | Docker + Git tags | Promote to production, tag release `v1.0.{build}` |
+
 | 7 | **Monitoring** | Prometheus + Grafana | Live dashboards, request rate, latency, memory |
 
 ---
