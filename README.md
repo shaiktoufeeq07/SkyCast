@@ -1,6 +1,5 @@
 # SkyCast API 
-
-> Real-time weather dashboard with a full 7-stage Jenkins CI/CD pipeline — built as a portfolio DevOps project.
+Real-time weather dashboard with a full 7-stage Jenkins CI/CD pipeline
 
 ![Pipeline](https://img.shields.io/badge/Jenkins-CI%2FCD-D24939?logo=jenkins&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
